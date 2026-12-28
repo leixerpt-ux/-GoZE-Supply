@@ -1,11 +1,11 @@
 {
   "name": "GoZE Supply",
-  "short_name": "GoZE Supply",
-  "description": "Your B2B supply operations workspace.",
+  "short_name": "GoZE",
+  "description": "B2B supply workspace for buyers, products, suppliers and orders.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#0b2029",
-  "theme_color": "#0b2029",
+  "theme_color": "#102b35",
   "icons": [
     {
       "src": "icon.svg",
