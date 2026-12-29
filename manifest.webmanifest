@@ -1,12 +1,12 @@
 {
-  "name": "GoZE Supply — Business Operations",
+  "name": "GoZE Supply",
   "short_name": "GoZE Supply",
   "description": "A practical command center for GoZE Supply operations.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f5f8f7",
-  "theme_color": "#0b2029",
+  "background_color": "#0B2630",
+  "theme_color": "#0B2630",
   "icons": [
     {"src":"assets/goze-mark.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
   ]
