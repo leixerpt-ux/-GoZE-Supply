@@ -4,7 +4,7 @@ const KEY='goze_supply_v1';
 const seed={settings:{businessName:'GoZE Supply',owner:'GoZE Owner',currency:'CAD',language:'en',baseAddress:'Toronto, ON',deliveryBase:5,deliveryPerKm:1.35,deliveryPerMinute:.25,defaultTax:0},customers:[],products:[],suppliers:[],orders:[],quotes:[],tasks:[],expenses:[],activities:[],setup:{}};
 let db=load(),page=location.hash.slice(1)||'home',setupStep=0;
 function load(){try{return {...structuredClone(seed),...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{return structuredClone(seed)}}
-function save(){localStorage.setItem(KEY,JSON.stringify(db));$('.live-status').innerHTML='<span></span> All changes saved'}
+function save(){localStorage.setItem(KEY,JSON.stringify(db));const s=$('.live-status');if(s)s.innerHTML='<span></span><label>Saved</label>'}
 function money(n){return new Intl.NumberFormat('en-CA',{style:'currency',currency:db.settings.currency||'CAD',maximumFractionDigits:2}).format(Number(n)||0)}
 function date(v){return v?new Date(v).toLocaleDateString('en-CA',{month:'short',day:'numeric',year:'numeric'}):'—'}
 function id(){return 'GZ-'+Math.random().toString(36).slice(2,8).toUpperCase()}

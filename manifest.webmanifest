@@ -1,13 +1,31 @@
 {
   "name": "GoZE Supply",
-  "short_name": "GoZE Supply",
-  "description": "A practical command center for GoZE Supply operations.",
+  "short_name": "GoZE",
+  "description": "GoZE Supply \u2014 business operations, made clear.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0B2630",
-  "theme_color": "#0B2630",
+  "orientation": "portrait",
+  "background_color": "#071e2a",
+  "theme_color": "#071e2a",
   "icons": [
-    {"src":"assets/goze-mark.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
