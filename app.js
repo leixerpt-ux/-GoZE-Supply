@@ -68,3 +68,13 @@ function saveSupabaseConfig(){let u=$('#sbUrl').value.trim(),k=$('#sbKey').value
 function testConnection(){let u=localStorage.getItem('goze_sb_url'),k=localStorage.getItem('goze_sb_key');$('#connectionCheck').innerHTML=`<div class="notice">${u&&k?'Credentials are present locally. A live authenticated database test is not implemented in this build, so connection is NOT verified.':'Project URL or publishable key is missing.'}</div>`}
 $('#modalBackdrop').addEventListener('click',e=>{if(e.target.id==='modalBackdrop')closeModal()});window.addEventListener('resize',()=>{if(page==='home'||page==='analytics')drawCharts()});
 render();
+
+// PWA update handling: activate the current release and keep the installed app in sync.
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+}
+// Close the mobile drawer after tapping outside it.
+document.addEventListener('click', (event) => {
+  const sidebar = document.querySelector('#sidebar');
+  if (sidebar?.classList.contains('open') && !event.target.closest('#sidebar') && !event.target.closest('#menuToggle')) sidebar.classList.remove('open');
+});

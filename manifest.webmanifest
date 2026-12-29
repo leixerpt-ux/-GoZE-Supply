@@ -1,1 +1,13 @@
-{"name":"GoZE Supply","short_name":"GoZE","start_url":"./","display":"standalone","background_color":"#071c24","theme_color":"#071c24","icons":[{"src":"assets/goze-mark.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{
+  "name": "GoZE Supply — Business Operations",
+  "short_name": "GoZE Supply",
+  "description": "A practical command center for GoZE Supply operations.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f8f7",
+  "theme_color": "#0b2029",
+  "icons": [
+    {"src":"assets/goze-mark.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
