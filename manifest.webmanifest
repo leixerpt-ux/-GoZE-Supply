@@ -1,31 +1,15 @@
 {
   "name": "GoZE Supply",
   "short_name": "GoZE",
-  "description": "GoZE Supply \u2014 business operations, made clear.",
+  "description": "GoZE Supply — control simple de tu negocio.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "background_color": "#17231f",
+  "theme_color": "#17231f",
   "orientation": "portrait",
-  "background_color": "#071e2a",
-  "theme_color": "#071e2a",
   "icons": [
-    {
-      "src": "assets/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "assets/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "assets/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
+    {"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
   ]
 }
